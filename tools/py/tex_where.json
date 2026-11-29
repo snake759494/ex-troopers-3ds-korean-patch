@@ -1,0 +1,775 @@
+{
+"id\\tex\\global_window_ID_HQ": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_id\\cmn.arc"
+],
+"id\\tex\\dummy_ID": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_area\\_base\\_minigame.arc",
+"romfs/arc\\_id\\cmn.arc",
+"romfs/arc\\_mission\\evbattle.arc"
+],
+"id\\tex\\icon_arrow_ID": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_battle\\cmn.arc",
+"romfs/arc\\_event\\ev1000.arc",
+"romfs/arc\\_event\\ev1001.arc",
+"romfs/arc\\_event\\ev1002.arc",
+"romfs/arc\\_event\\ev1003.arc",
+"romfs/arc\\_event\\ev1004.arc",
+"romfs/arc\\_event\\ev1006.arc",
+"romfs/arc\\_event\\ev1007.arc",
+"romfs/arc\\_event\\ev1008.arc",
+"romfs/arc\\_event\\ev1009.arc",
+"romfs/arc\\_event\\ev1010.arc",
+"romfs/arc\\_event\\ev1011.arc",
+"romfs/arc\\_event\\ev1012.arc",
+"romfs/arc\\_event\\ev1013.arc",
+"romfs/arc\\_event\\ev1014.arc",
+"romfs/arc\\_event\\ev1015.arc",
+"romfs/arc\\_event\\ev1016.arc",
+"romfs/arc\\_event\\ev1017.arc",
+"romfs/arc\\_event\\ev1018.arc",
+"romfs/arc\\_event\\ev1019.arc",
+"romfs/arc\\_event\\ev1020.arc",
+"romfs/arc\\_event\\ev1021.arc",
+"romfs/arc\\_event\\ev1022.arc",
+"romfs/arc\\_event\\ev1023.arc",
+"romfs/arc\\_event\\ev1031.arc",
+"romfs/arc\\_event\\ev2000.arc",
+"romfs/arc\\_event\\ev2001.arc",
+"romfs/arc\\_event\\ev2002.arc",
+"romfs/arc\\_event\\ev2003.arc",
+"romfs/arc\\_event\\ev2004.arc",
+"romfs/arc\\_event\\ev2005.arc",
+"romfs/arc\\_event\\ev2006.arc",
+"romfs/arc\\_event\\ev2007.arc",
+"romfs/arc\\_event\\ev2008.arc",
+"romfs/arc\\_event\\ev2009.arc",
+"romfs/arc\\_event\\ev2010.arc",
+"romfs/arc\\_event\\ev3000.arc",
+"romfs/arc\\_event\\ev3001.arc",
+"romfs/arc\\_event\\ev3002.arc",
+"romfs/arc\\_event\\ev4003.arc",
+"romfs/arc\\_event\\ev4004.arc",
+"romfs/arc\\_event\\ev4005.arc",
+"romfs/arc\\_event\\ev4006.arc",
+"romfs/arc\\_event\\ev4007.arc",
+"romfs/arc\\_id\\cmn.arc",
+"romfs/arc\\_mission\\k5030.arc",
+"romfs/arc\\_vs\\uVs9bCtrl.arc"
+],
+"id\\tex\\icon_item_ID_MQ": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_battle\\global.arc",
+"romfs/arc\\_id\\cmn.arc"
+],
+"id\\tex\\icon_weapon_ID_MQ": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_id\\cmn.arc"
+],
+"id\\tex\\connect_ID": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_id\\cmn.arc"
+],
+"id\\tex\\start_menu_ID_HQ": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_id\\cmn.arc"
+],
+"id\\tex\\load\\loading02_ID": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_id\\_loading\\loading02_ID.arc"
+],
+"id\\tex\\icon_mission_ID": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_id\\cmn.arc"
+],
+"id\\tex\\load\\loading_ID": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_id\\_base\\talkDemo.arc",
+"romfs/arc\\_id\\_loading\\loading_ID.arc"
+],
+"id\\tex\\talk_button_ID": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_id\\_base\\talkDemo.arc",
+"romfs/arc\\_id\\_mission\\cmn.arc"
+],
+"id\\tex\\tutorial_ID_HQ": [
+"romfs/arc\\lpt_cmn.arc",
+"romfs/arc\\_id\\_base\\cmn.arc",
+"romfs/arc\\_id\\_mission\\cmn.arc",
+"romfs/arc\\_id\\_result\\cmn.arc"
+],
+"id\\tex\\talk_002_ID": [
+"romfs/arc\\_area\\_base\\_minigame.arc",
+"romfs/arc\\_id\\_base\\visualLobby.arc",
+"romfs/arc\\_id\\_mission\\cmn.arc",
+"romfs/arc\\_mission\\evbattle.arc"
+],
+"id\\tex\\hud_ID_HQ": [
+"romfs/arc\\_area\\_base\\_minigame.arc",
+"romfs/arc\\_id\\_base\\visualLobby.arc",
+"romfs/arc\\_id\\_mission\\cmn.arc",
+"romfs/arc\\_mission\\evbattle.arc"
+],
+"id\\tex\\attention_ID": [
+"romfs/arc\\_area\\_logo\\capcom.arc"
+],
+"id\\tex\\title_ID_HQ": [
+"romfs/arc\\_area\\_title\\cmn.arc",
+"romfs/arc\\_id\\_title\\cmn.arc"
+],
+"id\\tex\\result_ID_HQ": [
+"romfs/arc\\_battle\\cmn.arc",
+"romfs/arc\\_id\\_result\\cmn.arc"
+],
+"id\\tex\\base_multi_vs_ID_HQ": [
+"romfs/arc\\_battle\\global.arc",
+"romfs/arc\\_id\\_base\\visualLobby.arc"
+],
+"id\\tex\\hud_vs_qte_ID_HQ": [
+"romfs/arc\\_event\\ev1000.arc"
+],
+"id\\tex\\hud_u_event_ID": [
+"romfs/arc\\_event\\ev1000.arc",
+"romfs/arc\\_event\\ev1001.arc",
+"romfs/arc\\_event\\ev1002.arc",
+"romfs/arc\\_event\\ev1003.arc",
+"romfs/arc\\_event\\ev1004.arc",
+"romfs/arc\\_event\\ev1006.arc",
+"romfs/arc\\_event\\ev1007.arc",
+"romfs/arc\\_event\\ev1008.arc",
+"romfs/arc\\_event\\ev1009.arc",
+"romfs/arc\\_event\\ev1010.arc",
+"romfs/arc\\_event\\ev1011.arc",
+"romfs/arc\\_event\\ev1012.arc",
+"romfs/arc\\_event\\ev1013.arc",
+"romfs/arc\\_event\\ev1014.arc",
+"romfs/arc\\_event\\ev1015.arc",
+"romfs/arc\\_event\\ev1016.arc",
+"romfs/arc\\_event\\ev1017.arc",
+"romfs/arc\\_event\\ev1018.arc",
+"romfs/arc\\_event\\ev1019.arc",
+"romfs/arc\\_event\\ev1020.arc",
+"romfs/arc\\_event\\ev1021.arc",
+"romfs/arc\\_event\\ev1022.arc",
+"romfs/arc\\_event\\ev1023.arc",
+"romfs/arc\\_event\\ev1031.arc",
+"romfs/arc\\_event\\ev2000.arc",
+"romfs/arc\\_event\\ev2001.arc",
+"romfs/arc\\_event\\ev2002.arc",
+"romfs/arc\\_event\\ev2003.arc",
+"romfs/arc\\_event\\ev2004.arc",
+"romfs/arc\\_event\\ev2005.arc",
+"romfs/arc\\_event\\ev2006.arc",
+"romfs/arc\\_event\\ev2007.arc",
+"romfs/arc\\_event\\ev2008.arc",
+"romfs/arc\\_event\\ev2009.arc",
+"romfs/arc\\_event\\ev2010.arc",
+"romfs/arc\\_event\\ev3000.arc",
+"romfs/arc\\_event\\ev3001.arc",
+"romfs/arc\\_event\\ev3002.arc",
+"romfs/arc\\_event\\ev4003.arc",
+"romfs/arc\\_event\\ev4004.arc",
+"romfs/arc\\_event\\ev4005.arc",
+"romfs/arc\\_event\\ev4006.arc",
+"romfs/arc\\_event\\ev4007.arc",
+"romfs/arc\\_mission\\k5030.arc",
+"romfs/arc\\_vs\\uVs9bCtrl.arc"
+],
+"id\\tex\\system_alert_ID": [
+"romfs/arc\\_id\\cmn.arc"
+],
+"id\\tex\\base_eat_001_ID_MQ": [
+"romfs/arc\\_id\\_base\\cafeEffect.arc"
+],
+"id\\tex\\base_u_ranking_ID_HQ": [
+"romfs/arc\\_id\\_base\\classRoom.arc"
+],
+"id\\tex\\talk_004_ID": [
+"romfs/arc\\_id\\_base\\cmn.arc",
+"romfs/arc\\_id\\_title\\cmn.arc"
+],
+"id\\tex\\base_ID_HQ": [
+"romfs/arc\\_id\\_base\\cmn.arc",
+"romfs/arc\\_id\\_mission\\extreme.arc",
+"romfs/arc\\_id\\_result\\cmn.arc",
+"romfs/arc\\_id\\_title\\cmn.arc"
+],
+"id\\tex\\base_dot_ID": [
+"romfs/arc\\_id\\_base\\cmn.arc",
+"romfs/arc\\_id\\_mission\\extreme.arc",
+"romfs/arc\\_id\\_title\\cmn.arc"
+],
+"id\\tex\\mission_ID_HQ": [
+"romfs/arc\\_id\\_base\\cmn.arc"
+],
+"id\\tex\\base_wep_ID_HQ": [
+"romfs/arc\\_id\\_base\\cmn.arc",
+"romfs/arc\\_id\\_mission\\extreme.arc"
+],
+"id\\tex\\icon_wep_lv_ID_MQ": [
+"romfs/arc\\_id\\_base\\cmn.arc",
+"romfs/arc\\_id\\_mission\\extreme.arc"
+],
+"id\\tex\\base_ext_ID_HQ": [
+"romfs/arc\\_id\\_base\\cmn.arc",
+"romfs/arc\\_id\\_mission\\extreme.arc"
+],
+"id\\tex\\mission_base_ID_MQ": [
+"romfs/arc\\_id\\_base\\cmn.arc",
+"romfs/arc\\_id\\_mission\\extreme.arc"
+],
+"id\\tex\\waiting_ID": [
+"romfs/arc\\_id\\_base\\mainHall.arc"
+],
+"id\\tex\\base_map_ID_HQ": [
+"romfs/arc\\_id\\_base\\mainUI.arc"
+],
+"id\\tex\\base_bg_ID": [
+"romfs/arc\\_id\\_base\\mainUI.arc",
+"romfs/arc\\_id\\_mission\\extreme.arc",
+"romfs/arc\\_id\\_result\\cmn.arc",
+"romfs/arc\\_id\\_title\\cmn.arc"
+],
+"id\\tex\\icon_map_ID_HQ": [
+"romfs/arc\\_id\\_base\\mainUI.arc",
+"romfs/arc\\_id\\_mission\\cmn.arc"
+],
+"id\\tex\\talk_001_ID": [
+"romfs/arc\\_id\\_base\\talkDemo.arc"
+],
+"id\\tex\\credit_ID_MQ": [
+"romfs/arc\\_id\\_credit\\cmn.arc"
+],
+"id\\tex\\endroll_pict_01_ID_HQ": [
+"romfs/arc\\_id\\_credit\\cmn.arc"
+],
+"id\\tex\\endroll_pict_02_ID_HQ": [
+"romfs/arc\\_id\\_credit\\cmn.arc"
+],
+"id\\tex\\endroll_pict_03_ID_HQ": [
+"romfs/arc\\_id\\_credit\\cmn.arc"
+],
+"id\\tex\\endroll_pict_04_ID_HQ": [
+"romfs/arc\\_id\\_credit\\cmn.arc"
+],
+"id\\tex\\endroll_pict_05_ID_HQ": [
+"romfs/arc\\_id\\_credit\\cmn.arc"
+],
+"id\\tex\\endroll_pict_06_ID_HQ": [
+"romfs/arc\\_id\\_credit\\cmn.arc"
+],
+"id\\tex\\load\\hm0000_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0000_load_ID.arc"
+],
+"id\\tex\\load\\hm0001_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0001_load_ID.arc"
+],
+"id\\tex\\load\\hm0002_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0002_load_ID.arc"
+],
+"id\\tex\\load\\hm0003_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0003_load_ID.arc"
+],
+"id\\tex\\load\\hm0004_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0004_load_ID.arc"
+],
+"id\\tex\\load\\hm0005_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0005_load_ID.arc"
+],
+"id\\tex\\load\\hm0006_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0006_load_ID.arc"
+],
+"id\\tex\\load\\hm0007_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0007_load_ID.arc"
+],
+"id\\tex\\load\\hm0008_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0008_load_ID.arc"
+],
+"id\\tex\\load\\hm0009_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0009_load_ID.arc"
+],
+"id\\tex\\load\\hm0010_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0010_load_ID.arc"
+],
+"id\\tex\\load\\hm0011_load_ID": [
+"romfs/arc\\_id\\_loading\\hm0011_load_ID.arc"
+],
+"id\\tex\\load\\load_base_ID": [
+"romfs/arc\\_id\\_loading\\load_base_ID.arc"
+],
+"id\\tex\\load\\load_l_ep01_ID": [
+"romfs/arc\\_id\\_loading\\load_l_ep01_ID.arc"
+],
+"id\\tex\\load\\load_l_ep02_ID": [
+"romfs/arc\\_id\\_loading\\load_l_ep02_ID.arc"
+],
+"id\\tex\\load\\load_l_ep03_ID": [
+"romfs/arc\\_id\\_loading\\load_l_ep03_ID.arc"
+],
+"id\\tex\\load\\load_l_ep04_ID": [
+"romfs/arc\\_id\\_loading\\load_l_ep04_ID.arc"
+],
+"id\\tex\\load\\load_l_ep05_ID": [
+"romfs/arc\\_id\\_loading\\load_l_ep05_ID.arc"
+],
+"id\\tex\\load\\load_l_mission_ID_HQ": [
+"romfs/arc\\_id\\_loading\\load_l_mission_ID_HQ.arc"
+],
+"id\\tex\\load\\load_map_00_ID": [
+"romfs/arc\\_id\\_loading\\load_map_00_ID.arc"
+],
+"id\\tex\\load\\load_map_01_ID": [
+"romfs/arc\\_id\\_loading\\load_map_01_ID.arc"
+],
+"id\\tex\\load\\load_map_02_ID": [
+"romfs/arc\\_id\\_loading\\load_map_02_ID.arc"
+],
+"id\\tex\\load\\load_map_03_ID": [
+"romfs/arc\\_id\\_loading\\load_map_03_ID.arc"
+],
+"id\\tex\\load\\load_map_04_ID": [
+"romfs/arc\\_id\\_loading\\load_map_04_ID.arc"
+],
+"id\\tex\\load\\load_map_05_ID": [
+"romfs/arc\\_id\\_loading\\load_map_05_ID.arc"
+],
+"id\\tex\\load\\load_map_06_ID": [
+"romfs/arc\\_id\\_loading\\load_map_06_ID.arc"
+],
+"id\\tex\\load\\load_u_ep01_ID": [
+"romfs/arc\\_id\\_loading\\load_u_ep01_ID.arc"
+],
+"id\\tex\\load\\load_u_ep02_ID": [
+"romfs/arc\\_id\\_loading\\load_u_ep02_ID.arc"
+],
+"id\\tex\\load\\load_u_ep03_ID": [
+"romfs/arc\\_id\\_loading\\load_u_ep03_ID.arc"
+],
+"id\\tex\\load\\load_u_ep04_ID": [
+"romfs/arc\\_id\\_loading\\load_u_ep04_ID.arc"
+],
+"id\\tex\\load\\load_u_ep05_ID": [
+"romfs/arc\\_id\\_loading\\load_u_ep05_ID.arc"
+],
+"id\\tex\\load\\load_vr_ID": [
+"romfs/arc\\_id\\_loading\\load_vr_ID.arc"
+],
+"id\\tex\\hud_vs_bg02_ID": [
+"romfs/arc\\_id\\_map\\hud_vs_bg02_ID.arc"
+],
+"id\\tex\\hud_vs_bg_ID": [
+"romfs/arc\\_id\\_map\\hud_vs_bg_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0000_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0000_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0010_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0010_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0010_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0010_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0011_0_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0011_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0011_0_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0011_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0012_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0012_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0021_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0021_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0022_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0022_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0023_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0023_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0024_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0024_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0024_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0024_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0030_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0030_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0030_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0030_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0032_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0032_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0032_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0032_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0040_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0040_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0040_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0040_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0040_2_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0040_2_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0050_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0050_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0050_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0050_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b0061_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b0061_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1000_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1000_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1000_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1000_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1001_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1001_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1002_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1002_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1003_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1003_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1004_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1004_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1006_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1006_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1007_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1007_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1007_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1007_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1008_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1008_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1009_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1009_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b100a_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b100a_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1010_0_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1010_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1010_0_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1010_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1020_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1020_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1020_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1020_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1020_2_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1020_2_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1030_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1030_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1031_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1031_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1040_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1040_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b1041_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b1041_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2001_0_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2001_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2001_0_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2001_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2002_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2002_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2002_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2002_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2003_0_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2003_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2003_0_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2003_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2003_0_2_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2003_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2003_0_3_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2003_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2004_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2004_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2004_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2004_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2004_2_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2004_2_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2005_0_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2005_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2005_0_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2005_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2011_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2011_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2021_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2021_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2023_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2023_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b2030_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b2030_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3000_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3000_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3001_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3001_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3010_0_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3010_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3010_0_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3010_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3010_0_2_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3010_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3010_0_3_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3010_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3011_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3011_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3012_0_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3012_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3012_0_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3012_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3012_1_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3012_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3012_1_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3012_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3013_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3013_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3020_0_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3020_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3020_0_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3020_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3030_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3030_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b3040_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b3040_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b4001_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b4001_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b4002_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b4002_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b4003_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b4003_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5000_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5000_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5000_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5000_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5002_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5002_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5003_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5003_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5005_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5005_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5006_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5006_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5007_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5007_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5010_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5010_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5020_0_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5020_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b5020_0_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b5020_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b6010_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b6010_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b6013_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b6013_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b7030_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b7030_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b7031_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b7031_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b7040_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b7040_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b7041_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b7041_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b7050_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b7050_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b7051_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b7051_0_ID.arc"
+],
+"id\\tex\\map\\map_tex_b7051_1_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b7051_1_ID.arc"
+],
+"id\\tex\\map\\map_tex_b7060_0_ID": [
+"romfs/arc\\_id\\_map\\map_tex_b7060_0_ID.arc"
+],
+"id\\tex\\hud_vs_ID_HQ": [
+"romfs/arc\\_id\\_mission\\cmn.arc"
+],
+"id\\tex\\special\\hm0000_sp_ID": [
+"romfs/arc\\_id\\_mission\\cmn.arc",
+"romfs/arc\\_special\\cmn.arc"
+],
+"id\\tex\\talk_003_ID": [
+"romfs/arc\\_id\\_mission\\cmn.arc"
+],
+"id\\tex\\event2_ID": [
+"romfs/arc\\_id\\_mission\\cmn.arc",
+"romfs/arc\\_special\\cmn.arc"
+],
+"id\\tex\\movie\\mov_000_ID": [
+"romfs/arc\\_id\\_movie\\mov_000_ID.arc"
+],
+"id\\tex\\movie\\mov_001_ID": [
+"romfs/arc\\_id\\_movie\\mov_001_ID.arc"
+],
+"id\\tex\\movie\\mov_002_ID": [
+"romfs/arc\\_id\\_movie\\mov_002_ID.arc"
+],
+"id\\tex\\movie\\mov_003_ID": [
+"romfs/arc\\_id\\_movie\\mov_003_ID.arc"
+],
+"id\\tex\\movie\\mov_004_ID": [
+"romfs/arc\\_id\\_movie\\mov_004_ID.arc"
+],
+"id\\tex\\movie\\mov_005_ID": [
+"romfs/arc\\_id\\_movie\\mov_005_ID.arc"
+],
+"id\\tex\\movie\\mov_006_ID": [
+"romfs/arc\\_id\\_movie\\mov_006_ID.arc"
+],
+"id\\tex\\movie\\mov_007_ID": [
+"romfs/arc\\_id\\_movie\\mov_007_ID.arc"
+],
+"id\\tex\\movie\\mov_008_ID": [
+"romfs/arc\\_id\\_movie\\mov_008_ID.arc"
+],
+"id\\tex\\movie\\mov_009_ID": [
+"romfs/arc\\_id\\_movie\\mov_009_ID.arc"
+],
+"id\\tex\\movie\\mov_010_ID": [
+"romfs/arc\\_id\\_movie\\mov_010_ID.arc"
+],
+"id\\tex\\movie\\mov_011_ID": [
+"romfs/arc\\_id\\_movie\\mov_011_ID.arc"
+],
+"id\\tex\\movie\\mov_012_ID": [
+"romfs/arc\\_id\\_movie\\mov_012_ID.arc"
+],
+"id\\tex\\movie\\mov_013_ID": [
+"romfs/arc\\_id\\_movie\\mov_013_ID.arc"
+],
+"id\\tex\\movie\\mov_014_ID": [
+"romfs/arc\\_id\\_movie\\mov_014_ID.arc"
+],
+"id\\tex\\movie\\mov_015_ID": [
+"romfs/arc\\_id\\_movie\\mov_015_ID.arc"
+],
+"id\\tex\\movie\\mov_016_ID": [
+"romfs/arc\\_id\\_movie\\mov_016_ID.arc"
+],
+"id\\tex\\movie\\mov_017_ID": [
+"romfs/arc\\_id\\_movie\\mov_017_ID.arc"
+],
+"id\\tex\\movie\\mov_018_ID": [
+"romfs/arc\\_id\\_movie\\mov_018_ID.arc"
+],
+"id\\tex\\movie\\mov_019_ID": [
+"romfs/arc\\_id\\_movie\\mov_019_ID.arc"
+],
+"id\\tex\\movie\\mov_020_ID": [
+"romfs/arc\\_id\\_movie\\mov_020_ID.arc"
+],
+"id\\tex\\movie\\mov_021_ID": [
+"romfs/arc\\_id\\_movie\\mov_021_ID.arc"
+],
+"id\\tex\\movie\\mov_022_ID": [
+"romfs/arc\\_id\\_movie\\mov_022_ID.arc"
+],
+"id\\tex\\movie\\mov_023_ID": [
+"romfs/arc\\_id\\_movie\\mov_023_ID.arc"
+],
+"id\\tex\\movie\\mov_024_ID": [
+"romfs/arc\\_id\\_movie\\mov_024_ID.arc"
+],
+"id\\tex\\movie\\mov_025_ID": [
+"romfs/arc\\_id\\_movie\\mov_025_ID.arc"
+],
+"id\\tex\\movie\\mov_026_ID": [
+"romfs/arc\\_id\\_movie\\mov_026_ID.arc"
+],
+"id\\tex\\movie\\mov_027_ID": [
+"romfs/arc\\_id\\_movie\\mov_027_ID.arc"
+],
+"id\\tex\\movie\\mov_028_ID": [
+"romfs/arc\\_id\\_movie\\mov_028_ID.arc"
+],
+"id\\tex\\movie\\mov_lock_ID": [
+"romfs/arc\\_id\\_movie\\mov_lock_ID.arc"
+],
+"id\\tex\\hud_l_event00_ID_HQ": [
+"romfs/arc\\_mission\\evbattle.arc"
+],
+"id\\tex\\special\\hm0003_sp_ID": [
+"romfs/arc\\_special\\cmn.arc"
+],
+"id\\tex\\special\\hm0015_sp_ID": [
+"romfs/arc\\_special\\cmn.arc"
+],
+"id\\tex\\talk_005_ID": [
+"romfs/arc\\_special\\cmn.arc"
+]
+}

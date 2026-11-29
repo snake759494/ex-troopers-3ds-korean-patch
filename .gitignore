@@ -1,0 +1,29 @@
+# 게임 원본·산출물 (배포하지 않음)
+*.3ds
+*.cia
+*.cxi
+*.cfa
+*.bin
+*.xdelta
+romfs/
+exefs/
+out_romfs/
+fontdump/
+_allimg/
+img/
+_cache/
+_view/
+tr/
+jp_text.json
+
+# 글꼴·외부 실행 파일
+*.ttf
+*.otf
+*.exe
+tools/3dstool/
+tools/azahar/
+tools/galmuri/
+
+# 파이썬
+__pycache__/
+*.pyc

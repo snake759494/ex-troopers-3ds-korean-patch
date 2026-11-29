@@ -1,0 +1,250 @@
+241f5deb 11742
+79c47b59 7416
+2749c8a8 3494
+58a15856 3491
+6d5ae854 2571
+72b4e538 2138
+4e397417 2027
+66b45610 1556
+1e7b1ef6 839
+15d782fb 629
+76820d81 628
+1b520b68 616
+1bcc4966 526
+4c0db839 478
+12191ba1 370
+3a7c0812 264
+22948394 234
+66bcc342 208
+167dbbff 202
+51fc779f 202
+39c52040 169
+242bb29a 167
+5f36b659 141
+2672f2d4 136
+6360f04f 134
+2d462600 110
+254a0337 101
+2f94f561 100
+78e0dee6 98
+17b10794 96
+13bc0ace 95
+6fcfa2ec 86
+7b69c8bf 67
+180e149d 65
+1f0cbeeb 45
+078edb2f 44
+7dee9c90 42
+6c39d392 41
+319de76e 38
+232e228c 37
+2b40ae8f 37
+57fe93bf 37
+6eead597 22
+07e8e445 22
+7963691c 15
+276de8b7 14
+72d5b36a 8
+6ef2aad4 7
+4bbc1267 6
+227fbe84 6
+77967f14 6
+5c7ff59d 4
+6d32a44b 4
+73850d05 4
+3e8c2211 3
+06ef9a55 3
+157388d3 2
+7b7469e5 2
+6e7ddc8b 2
+7174f374 2
+72ccde0e 2
+5f3dfa3c 2
+5e97587c 2
+64596447 2
+4ac5c529 2
+3734b23a 2
+7ffd90d7 2
+1e064791 2
+44c79adc 2
+0481d0ca 1
+129fe7c4 1
+77892f95 1
+5a4d542f 1
+4e39f8c0 1
+57265000 1
+358012e8 1
+69f530ce 1
+0f9c5829 1
+72486806 1
+0ecd7df4 1
+0315e81f 1
+780febec 1
+70108a0a 1
+7ec37134 1
+180ba45f 1
+07f768af 1
+199fdb52 1
+22e107b2 1
+romfs\arc\_area\_base\_minigame.arc 2 ['id\\font\\jpn\\font00_jpn', 'id\\text\\jpn\\base_common_jpn']
+romfs\arc\_area\_title\cmn.arc 1 ['id\\font\\jpn\\font00_jpn']
+romfs\arc\_battle\cmn.arc 2 ['id\\font\\jpn\\font00_jpn', 'id\\font\\jpn\\font03_jpn']
+romfs\arc\_battle\global.arc 2 ['id\\font\\jpn\\font00_jpn', 'id\\text\\jpn\\network_common_jpn']
+romfs\arc\_event\_td\cmn.arc 1 ['id\\text\\jpn\\lpt_talk_event_jpn']
+romfs\arc\_event\ev1000.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1001.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1002.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1003.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1004.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1006.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1007.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1008.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1009.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1010.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1011.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1012.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1013.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1014.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1015.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1016.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1017.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1018.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1019.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1020.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1021.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1022.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1023.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev1031.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2000.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2001.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2002.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2003.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2004.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2005.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2006.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2007.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2008.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2009.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev2010.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev3000.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev3001.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev3002.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev4003.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev4004.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev4005.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev4006.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_event\ev4007.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_id\_base\cmn.arc 8 ['id\\text\\jpn\\tutorial_jpn', 'id\\text\\jpn\\base_common_jpn', 'id\\font\\jpn\\font02_jpn']
+romfs\arc\_id\_base\devEffect.arc 2 ['id\\font\\jpn\\font00_jpn', 'id\\font\\jpn\\font03_jpn']
+romfs\arc\_id\_base\mainHall.arc 4 ['id\\text\\jpn\\wiz_menu_jpn', 'id\\text\\jpn\\gallery_menu_jpn', 'id\\text\\jpn\\gallery_movie_jpn']
+romfs\arc\_id\_base\visualLobby.arc 2 ['id\\text\\jpn\\wiz_menu_jpn', 'id\\text\\jpn\\gallery_menu_jpn']
+romfs\arc\_id\_credit\cmn.arc 3 ['id\\text\\jpn\\clear_jpn', 'id\\font\\jpn\\font_credit_jpn', 'id\\text\\jpn\\credit_jpn']
+romfs\arc\_id\_mission\cmn.arc 3 ['id\\text\\jpn\\tutorial_jpn', 'id\\text\\jpn\\cutin_msg_jpn', 'id\\text\\jpn\\mmsg_common_jpn']
+romfs\arc\_id\_mission\extreme.arc 4 ['id\\font\\jpn\\font02_jpn', 'id\\text\\jpn\\mselect_jpn', 'id\\text\\jpn\\status_menu_jpn']
+romfs\arc\_id\_result\cmn.arc 2 ['id\\font\\jpn\\font02_jpn', 'id\\text\\jpn\\tutorial_jpn']
+romfs\arc\_id\_text\base_common.arc 11 ['id\\text\\jpn\\base_common_jpn', 'id\\text\\jpn\\base_uimsg_jpn', 'id\\text\\jpn\\dev_menu_jpn']
+romfs\arc\_id\_text\base_ep1.arc 1 ['id\\text\\jpn\\base_1msg_jpn']
+romfs\arc\_id\_text\base_ep2.arc 1 ['id\\text\\jpn\\base_2msg_jpn']
+romfs\arc\_id\_text\base_ep3.arc 1 ['id\\text\\jpn\\base_3msg_jpn']
+romfs\arc\_id\_text\base_ep4.arc 1 ['id\\text\\jpn\\base_4msg_jpn']
+romfs\arc\_id\_text\base_ep5.arc 1 ['id\\text\\jpn\\base_5msg_jpn']
+romfs\arc\_id\_text\base_ep6.arc 1 ['id\\text\\jpn\\base_6msg_jpn']
+romfs\arc\_id\_text\common.arc 16 ['id\\font\\icon\\pad', 'id\\font\\jpn\\font00_jpn', 'id\\font\\jpn\\font01_jpn']
+romfs\arc\_id\_text\hud_common.arc 3 ['id\\text\\jpn\\lpt_hud_message_jpn', 'id\\text\\jpn\\hud_action_jpn', 'id\\text\\jpn\\mstatus_jpn']
+romfs\arc\_id\_text\result.arc 1 ['id\\text\\jpn\\result_jpn']
+romfs\arc\_id\_title\cmn.arc 6 ['id\\text\\jpn\\mselect_jpn', 'id\\text\\jpn\\title_jpn', 'id\\text\\jpn\\base_common_jpn']
+romfs\arc\_id\cmn.arc 1 ['id\\text\\jpn\\shop_jpn']
+romfs\arc\_mission\d3110.arc 1 ['id\\text\\jpn\\mission_msg\\d3110_jpn']
+romfs\arc\_mission\d3910.arc 1 ['id\\text\\jpn\\mission_msg\\d3910_jpn']
+romfs\arc\_mission\d6010.arc 1 ['id\\text\\jpn\\mission_msg\\d6010_jpn']
+romfs\arc\_mission\d6020.arc 1 ['id\\text\\jpn\\mission_msg\\d6020_jpn']
+romfs\arc\_mission\evbattle.arc 3 ['id\\font\\jpn\\font00_jpn', 'id\\text\\jpn\\mission_msg\\k0001_jpn', 'id\\text\\jpn\\tutorial_jpn']
+romfs\arc\_mission\k0000.arc 1 ['id\\text\\jpn\\mission_msg\\k0000_jpn']
+romfs\arc\_mission\k0001.arc 1 ['id\\text\\jpn\\mission_msg\\k0001_jpn']
+romfs\arc\_mission\k1010.arc 1 ['id\\text\\jpn\\mission_msg\\k1010_jpn']
+romfs\arc\_mission\k1020.arc 1 ['id\\text\\jpn\\mission_msg\\k1020_jpn']
+romfs\arc\_mission\k1030.arc 1 ['id\\text\\jpn\\mission_msg\\k1030_jpn']
+romfs\arc\_mission\k1040.arc 1 ['id\\text\\jpn\\mission_msg\\k1040_jpn']
+romfs\arc\_mission\k1050.arc 1 ['id\\text\\jpn\\mission_msg\\k1050_jpn']
+romfs\arc\_mission\k1060.arc 1 ['id\\text\\jpn\\mission_msg\\k1060_jpn']
+romfs\arc\_mission\k1070.arc 1 ['id\\text\\jpn\\mission_msg\\k1070_jpn']
+romfs\arc\_mission\k1080.arc 1 ['id\\text\\jpn\\mission_msg\\k1080_jpn']
+romfs\arc\_mission\k1090.arc 1 ['id\\text\\jpn\\mission_msg\\k1090_jpn']
+romfs\arc\_mission\k2010.arc 1 ['id\\text\\jpn\\mission_msg\\k2010_jpn']
+romfs\arc\_mission\k2020.arc 1 ['id\\text\\jpn\\mission_msg\\k2020_jpn']
+romfs\arc\_mission\k2030.arc 1 ['id\\text\\jpn\\mission_msg\\k2030_jpn']
+romfs\arc\_mission\k2040.arc 1 ['id\\text\\jpn\\mission_msg\\k2040_jpn']
+romfs\arc\_mission\k2050.arc 1 ['id\\text\\jpn\\mission_msg\\k2050_jpn']
+romfs\arc\_mission\k2060.arc 1 ['id\\text\\jpn\\mission_msg\\k2060_jpn']
+romfs\arc\_mission\k2070.arc 1 ['id\\text\\jpn\\mission_msg\\k2070_jpn']
+romfs\arc\_mission\k2080.arc 1 ['id\\text\\jpn\\mission_msg\\k2080_jpn']
+romfs\arc\_mission\k2090.arc 1 ['id\\text\\jpn\\mission_msg\\k2090_jpn']
+romfs\arc\_mission\k2100.arc 1 ['id\\text\\jpn\\mission_msg\\k2100_jpn']
+romfs\arc\_mission\k2110.arc 1 ['id\\text\\jpn\\mission_msg\\k2110_jpn']
+romfs\arc\_mission\k2120.arc 1 ['id\\text\\jpn\\mission_msg\\k2120_jpn']
+romfs\arc\_mission\k3010.arc 1 ['id\\text\\jpn\\mission_msg\\k3010_jpn']
+romfs\arc\_mission\k3020.arc 1 ['id\\text\\jpn\\mission_msg\\k3020_jpn']
+romfs\arc\_mission\k3030.arc 1 ['id\\text\\jpn\\mission_msg\\k3030_jpn']
+romfs\arc\_mission\k3040.arc 1 ['id\\text\\jpn\\mission_msg\\k3040_jpn']
+romfs\arc\_mission\k3050.arc 1 ['id\\text\\jpn\\mission_msg\\k3050_jpn']
+romfs\arc\_mission\k3060.arc 1 ['id\\text\\jpn\\mission_msg\\k3060_jpn']
+romfs\arc\_mission\k3070.arc 1 ['id\\text\\jpn\\mission_msg\\k3070_jpn']
+romfs\arc\_mission\k3080.arc 1 ['id\\text\\jpn\\mission_msg\\k3080_jpn']
+romfs\arc\_mission\k3090.arc 1 ['id\\text\\jpn\\mission_msg\\k3090_jpn']
+romfs\arc\_mission\k3100.arc 1 ['id\\text\\jpn\\mission_msg\\k3100_jpn']
+romfs\arc\_mission\k3110.arc 1 ['id\\text\\jpn\\mission_msg\\k3110_jpn']
+romfs\arc\_mission\k4010.arc 1 ['id\\text\\jpn\\mission_msg\\k4010_jpn']
+romfs\arc\_mission\k4020.arc 1 ['id\\text\\jpn\\mission_msg\\k4020_jpn']
+romfs\arc\_mission\k4030.arc 1 ['id\\text\\jpn\\mission_msg\\k4030_jpn']
+romfs\arc\_mission\k4040.arc 1 ['id\\text\\jpn\\mission_msg\\k4040_jpn']
+romfs\arc\_mission\k4050.arc 1 ['id\\text\\jpn\\mission_msg\\k4050_jpn']
+romfs\arc\_mission\k4060.arc 1 ['id\\text\\jpn\\mission_msg\\k4060_jpn']
+romfs\arc\_mission\k4070.arc 1 ['id\\text\\jpn\\mission_msg\\k4070_jpn']
+romfs\arc\_mission\k4080.arc 1 ['id\\text\\jpn\\mission_msg\\k4080_jpn']
+romfs\arc\_mission\k4090.arc 1 ['id\\text\\jpn\\mission_msg\\k4090_jpn']
+romfs\arc\_mission\k5010.arc 1 ['id\\text\\jpn\\mission_msg\\k5010_jpn']
+romfs\arc\_mission\k5020.arc 1 ['id\\text\\jpn\\mission_msg\\k5020_jpn']
+romfs\arc\_mission\k5030.arc 3 ['id\\text\\jpn\\mission_msg\\k5030_jpn', 'id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\_mission\m1010.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m1020.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m1030.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m1500.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2010.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2020.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2030.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2040.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2050.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2060.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2070.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2080.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2090.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m2100.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m3010.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m3020.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m3030.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m3040.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m3060.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m3070.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m3080.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m3090.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m4010.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m4020.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m4030.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m4040.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m4050.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m4060.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m4080.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m6010.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m6020.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m6030.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m6510.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m6520.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m6530.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m7010.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m7020.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m7030.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m7510.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_mission\m7520.arc 1 ['id\\text\\jpn\\mission_msg\\mmsg_free_jpn']
+romfs\arc\_special\cmn.arc 1 ['id\\font\\jpn\\font03_jpn']
+romfs\arc\_vs\uVs9bCtrl.arc 2 ['id\\font\\jpn\\font03_jpn', 'id\\font\\jpn\\font00_jpn']
+romfs\arc\lpt_cmn.arc 13 ['id\\font\\jpn\\font00_jpn', 'id\\font\\icon\\pad', 'id\\text\\jpn\\items_jpn']
