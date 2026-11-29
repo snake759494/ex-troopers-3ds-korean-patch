@@ -3,15 +3,15 @@
  "date": "2026-11-29",
  "game": "E.X. Troopers (Japan) / 0004000000053700 / 3DS (.3ds)",
  "asset": "EXTroopers_3DS_KO_v1.0.xdelta",
- "asset_size": 71064713,
- "asset_sha256": "14c425603b00ef63ae2df7413b3ffe050986b8177e9bfda44ce1005cbe5a47f9",
+ "asset_size": 71451305,
+ "asset_sha256": "e6b90edf9ae26b4c153261660a33724322d036a848897fb591fadb289368ef5a",
  "xdelta_options": "xdelta3 -e -0 -B 1073741824 (no compression)",
  "source_size": 4294967296,
  "source_md5": "0eff63346ea95d347d878f6cc5f93fc2",
  "source_sha1": "e68b7a84c34f04739e4a21449791c75ba1566817",
  "source_sha256": "7fcf9e43dc3ad075e6bf72427a66ed9170324546916991dae69d7363c862413a",
  "output_size": 4294967296,
- "output_md5": "d03038aaa2b38ea353116d05d6761c11",
- "output_sha1": "885f7317fdcd439c0323b8c292ee2ec37adca59c",
- "output_sha256": "4cdcfe7f6e97cd3c289a3e7de5c20d91acd40d389fe8a769b3f12bee1f717e2d"
+ "output_md5": "72c8077f6f7f712b78281b941096763a",
+ "output_sha1": "0542b3ef8bffaea5d51b97146f0e22dcfaa33d84",
+ "output_sha256": "66d7d4a54b78a6358b2de4e41825a653f15988e6acbf16d417045e3e1ba078d2"
 }

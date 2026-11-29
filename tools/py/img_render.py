@@ -19,4 +19,10 @@ for k, items in img_spec.S.items():
 import imgpatch
 imgpatch.attention(Image.open('_allimg/id__tex__attention_ID.png').convert('RGBA')).save('img/attention_ID.png')
 imgpatch.system_alert(Image.open('_allimg/id__tex__system_alert_ID.png').convert('RGBA')).save('img/system_alert_ID.png')
+import logo_sub
+for n in logo_sub.LOGOS:
+    k = [f for f in ('id__tex__' + n, 'id__tex__load__' + n, 'id__tex__movie__' + n) if f in idx][0]
+    src = 'img/%s.png' % n
+    base = Image.open(src).convert('RGBA') if os.path.exists(src) else Image.open('_allimg/%s.png' % k).convert('RGBA')
+    logo_sub.apply(n, base).save(src)
 print('rendered', len(img_spec.S))
