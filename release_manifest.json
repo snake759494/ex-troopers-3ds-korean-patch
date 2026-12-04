@@ -1,17 +1,17 @@
 {
- "version": "v1.1",
- "date": "2026-12-03",
+ "version": "v1.2",
+ "date": "2026-12-04",
  "game": "E.X. Troopers (Japan) / 0004000000053700 / 3DS (.3ds)",
- "asset": "EXTroopers_3DS_KO_v1.1.xdelta",
- "asset_size": 1137192160,
- "asset_sha256": "a11b2301094ae36bbcbdc1dfadbe85267c017ec483b006d1d8a6423418a060b6",
+ "asset": "EXTroopers_3DS_KO_v1.2.xdelta",
+ "asset_size": 410933835,
+ "asset_sha256": "4f45699820e0db982dd1f5109a90184314f3770035b4e24c5ed2169b1883a8b2",
  "xdelta_options": "xdelta3 -e -0 -B 1073741824 (no compression)",
  "source_size": 4294967296,
  "source_md5": "0eff63346ea95d347d878f6cc5f93fc2",
  "source_sha1": "e68b7a84c34f04739e4a21449791c75ba1566817",
  "source_sha256": "7fcf9e43dc3ad075e6bf72427a66ed9170324546916991dae69d7363c862413a",
  "output_size": 4294967296,
- "output_md5": "7aa163b03f58fc13c4965035a4a9834c",
- "output_sha1": "cca27f0f7c0a71bd13b1911833550e909631aa24",
- "output_sha256": "18fa9f1fff278817680135927c9c92645428e1ec4868b2970a584721214e44f5"
+ "output_md5": "f94cad6a1cb2e9bbfd50649302148499",
+ "output_sha1": "d8cd9066464991f7eb1d2e099a244182ac4e5418",
+ "output_sha256": "c1a97df0b40fca9607b84b945d4d684d9d7c5d8cf26957519cfd4d6875e13dbd"
 }
