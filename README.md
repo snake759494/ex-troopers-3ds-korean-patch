@@ -8,13 +8,13 @@
 - **이벤트 만화 영상:** 동영상 27개(약 105분)의 말풍선 대사 1,840줄을 번역해 화면 아래 자막으로 입혔습니다. 영상을 다시 압축하지 않아 화질과 음성은 원본과 같습니다(말풍선 원본은 그대로).
 - **글꼴:** 게임 글꼴 5종(본문·HUD·큰 제목 2종·스태프롤)을 한글 글꼴로 다시 만들었습니다.
 
-14,442개 고유 문장(원문 약 38만 자)을 모두 직접 번역했습니다. 현재 배포판은 **v1.2 (2026-12-04)**입니다.
+14,626개 고유 문장(원문 약 38만 자)을 모두 직접 번역했습니다. 현재 배포판은 **v1.3 (2026-12-18)**입니다.
 
 [패치 다운로드](https://github.com/snake759494/ex-troopers-3ds-korean-patch/releases/latest) · [기술 설명](docs/TECHNICAL.md) · [재빌드](docs/BUILD.md) · [변경 기록](CHANGELOG.md) · [권리 안내](RIGHTS.md)
 
 ![타이틀](docs/images/01_title.png)
 
-릴리즈에 첨부한 파일은 한글패치 **EXTroopers_3DS_KO_v1.2.xdelta** 하나입니다.
+릴리즈에 첨부한 파일은 한글패치 **EXTroopers_3DS_KO_v1.3.xdelta** 하나입니다.
 
 저장소에는 제작 소스와 한국어 번역만 공개합니다. 다음 파일은 넣지 않았습니다.
 - 원본 `.3ds`와 패치를 적용한 `.3ds`
@@ -39,11 +39,11 @@ GitHub가 자동으로 만드는 Source code ZIP/TAR는 저장소 소스를 압�
 | **원본 MD5** | `0eff63346ea95d347d878f6cc5f93fc2` |
 | 원본 크기 | 4,294,967,296 바이트 |
 | 원본 SHA-1 | `e68b7a84c34f04739e4a21449791c75ba1566817` |
-| xdelta 파일 크기 | 410,933,835 바이트 |
-| xdelta SHA-256 | `4f45699820e0db982dd1f5109a90184314f3770035b4e24c5ed2169b1883a8b2` |
+| xdelta 파일 크기 | 411,708,617 바이트 |
+| xdelta SHA-256 | `005ad9a4cbcc84393cd3cfd77e22f15ecd7a2769654fdffb7ebfb36a4473a4a2` |
 | 적용 결과 크기 | 4,294,967,296 바이트 |
-| 적용 결과 MD5 | `f94cad6a1cb2e9bbfd50649302148499` |
-| d8cd9066464991f7eb1d2e099a244182ac4e5418` |
+| 적용 결과 MD5 | `b97146bd1becb34a75e8870ef420668c` |
+| 적용 결과 SHA-1 | `c5faa7480942ab511ac242b20f48f623c6e9675a` |
 
 원본 게임 파일은 사용자가 직접 준비해야 합니다.
 
@@ -59,7 +59,7 @@ Get-FileHash -Algorithm MD5 -LiteralPath '.\E.X. Troopers (Japan).3ds'
 
 ### 2. xdelta UI로 적용
 
-1. 릴리즈에서 `EXTroopers_3DS_KO_v1.2.xdelta`를 받습니다.
+1. 릴리즈에서 `EXTroopers_3DS_KO_v1.3.xdelta`를 받습니다.
 2. xdelta3 패치를 지원하는 도구에서 **Apply Patch** 기능을 엽니다.
 3. **Patch**에는 xdelta 파일을, **Source File**에는 해시가 일치하는 원본 `.3ds`를 선택합니다.
 4. **Output File**에는 새 파일 이름을 지정합니다(예: `E.X. Troopers (Korean).3ds`).
@@ -69,7 +69,7 @@ xdelta는 호환성을 위해 압축 없이(`-0`) 만들었습니다. xdelta 자
 ### 명령줄로 적용
 
 ```powershell
-.\xdelta3.exe -d -s '.\E.X. Troopers (Japan).3ds' '.\EXTroopers_3DS_KO_v1.2.xdelta' '.\E.X. Troopers (Korean).3ds'
+.\xdelta3.exe -d -s '.\E.X. Troopers (Japan).3ds' '.\EXTroopers_3DS_KO_v1.3.xdelta' '.\E.X. Troopers (Korean).3ds'
 ```
 
 ### 3. 실행
@@ -88,7 +88,7 @@ xdelta는 호환성을 위해 압축 없이(`-0`) 만들었습니다. xdelta 자
 
 ## 알려진 한계
 
-- Azahar(에뮬레이터)에서 타이틀·세이브·EP0 미션 전체·EP1 기지 대화·메뉴·메일·데이터베이스·스태프롤을 직접 확인했습니다. EP2 이후 대사와 통신 대전 화면은 줄 폭 계산으로만 확인했습니다.
+- Azahar(에뮬레이터)에서 타이틀·세이브·EP0 미션 전체·EP1 기지 대화·메뉴·메일·데이터베이스·스태프롤을 직접 확인했습니다. v1.3에서는 모든 문장의 글자가 글꼴에 있는지도 전수 대조했습니다. EP2 이후 대사와 통신 대전 화면은 줄 폭 계산으로만 확인했습니다.
 - 3DS 실기에서는 확인하지 못했습니다.
 - 이벤트 동영상은 말풍선을 그대로 두고 아래에 한국어 자막을 덧입혔습니다. 오프닝·스태프롤 영상과 의성어 그림(ドドド 등)은 원래 그대로입니다.
 - 아주 작은 그림 라벨 몇 곳은 원본 글자를 지운 자리가 확대하면 살짝 보입니다.

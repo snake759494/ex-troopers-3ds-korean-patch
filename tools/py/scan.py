@@ -5,7 +5,7 @@ for root, _, fs in os.walk('romfs'):
     for f in fs:
         if not f.endswith('.arc'): continue
         p = os.path.join(root, f)
-        d = open(p, 'rb').read(12 + 0x50 * 200)
+        d = open(p, 'rb').read()
         n = struct.unpack_from('<H', d, 6)[0]
         for i in range(n):
             o = 12 + i * 0x50

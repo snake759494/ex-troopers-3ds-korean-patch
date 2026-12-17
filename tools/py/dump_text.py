@@ -20,6 +20,6 @@ for n, s in variants.items():
     if len(s) > 1: print('MULTI', n, len(s))
 out = {}
 for h, (n, g) in uniq.items():
-    out[n.split(chr(92))[-1] + ('' if len(variants[n]) == 1 else '@' + h[:6])] = [[k, s] for k, s in zip(g['keys'] + [''] * 999, g['strs'])]
+    out[n.split(chr(92))[-1] + ('' if len(variants[n]) == 1 else '@' + h[:6])] = [[k, s] for k, s in zip(g['keys'] + [''] * (len(g['strs']) - len(g['keys'])), g['strs'])]
 json.dump(out, open('jp_text.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 json.dump({k: sorted(set(v)) for k, v in where.items()}, open('where.json', 'w'), indent=0)

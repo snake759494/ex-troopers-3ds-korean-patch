@@ -7,15 +7,21 @@ order += ['base_common_jpn', 'lpt_talk_event_jpn']
 order += sorted(k for k in d if re.match(r'[kd]\d{4}_jpn', k))
 order += ['lpt_hud_message_jpn']
 order += [k for k in d if k not in order]
-seen = set(); items = []
+LATE = {'base_common_jpn': 1820, 'mdata_jpn': 999}   # v1.2까지 추출에서 빠졌던 구간 → 마지막 묶음(p20)
+seen = set(); items = []; late = []
 for f in order:
-    for k, s in d[f]:
+    for k, s in d[f][:LATE.get(f)]:
         if JP.search(s) and s not in seen:
             seen.add(s); items.append((f + ':' + k, s))
 LIM = 20000; chunks = [[]]; n = 0
 for it in items:
     if n > LIM: chunks.append([]); n = 0
     chunks[-1].append(it); n += len(it[1])
+for f, n in LATE.items():
+    for j, (k, s) in enumerate(d[f][n:], n):
+        if JP.search(s) and not re.search('^[０-９Ａ-Ｚａ-ｚ－]+$', s) and s not in seen:
+            seen.add(s); late.append(('%s:%d' % (f, j), s))
+chunks.append(late)
 for i, c in enumerate(chunks):
     json.dump([[k, s] for k, s in c], open('tr/p%02d_jp.json' % i, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print(i, len(c), sum(len(s) for _, s in c), c[0][0])
